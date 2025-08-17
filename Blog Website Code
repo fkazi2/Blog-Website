@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 6</title>
+</head>
+
+<body>
+    <h2>Topic: Table</h2>
+
+    <div style="background-color: aquamarine;">
+        <table border="3">
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Cell</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td rowspan="2">1</td>
+                    <td>Lorem, ipsum.</td>
+                    <td>ali@gmail.com</td>
+                    <td colspan="2">123567890</td>
+                </tr>
+                <tr>
+                    <td>Lorem, ipsum.</td>
+                    <td>ali@gmail.com</td>
+                    <td>123567</td>
+                    <td>12345790</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Lorem, ipsum.</td>
+                    <td>ali@gmail.com</td>
+                    <td>1235690</td>
+                    <td>12345783490</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <br>
+
+
+    <span style="background-color: aquamarine;">
+        Lorem ipsum dolor sit, amet consectetur adipisicing. (span)
+    </span>
+
+    <span style="background-color: rgb(0, 255, 170);">
+        Lorem ipsum dolor sit, amet consectetur adipisicing. (span)
+    </span>
+
+    <div style="background-color: blue; color: aliceblue;">
+        Lorem ipsum dolor sit, amet consectetur adipisicing. (div)
+    </div>
+</body>
+
+</html>
